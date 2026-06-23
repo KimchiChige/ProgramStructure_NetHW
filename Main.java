@@ -2,9 +2,9 @@ import java.util.Scanner;
 
 class Main{
 
-    public static int calcDuty(int a, int b){
-        int calcRes = ((a/100)+b*100);
-        return calcRes;
+    public static int calcDuty(int price, int weight){
+        int calcResult = ((price/100)+weight*100);
+        return calcResult;
     }
     public static void main(String[] args){
         Scanner scanner = new Scanner(System.in);
@@ -14,8 +14,8 @@ class Main{
         System.out.print("Введите вес товара (в кг): ");
         int weight = scanner.nextInt();
   
-        int res = calcDuty(price, weight);
-        System.out.println("Размер пошлины в рублях составит: " + res);
+        int result = calcDuty(price, weight);
+        System.out.println("Размер пошлины в рублях составит: " + result);
 
 
     }
